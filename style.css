@@ -1,0 +1,1790 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    overflow-x: hidden;
+    min-width: 200px;
+}
+
+/*Página principal do site IPSCARRS*/
+
+.cabecalho_topo_site{
+    width: 100%;
+    height: 24vh;
+}
+
+/*Parte da central de atendimento*/
+
+.div_cabecalho_central_atendimento{
+    width: 100%;
+    background-color: #5E0901;
+    height: 17%;
+    display: flex;
+    align-items: center;
+    justify-content: right;
+    box-sizing: border-box;
+    padding: 0.5rem;
+}
+
+.div_cabecalho_central_atendimento>a{
+    text-decoration: none;
+    font-size: clamp(.8rem, 1.2vw, 2rem);
+    color: #e3e9fd;
+}
+
+/*Parte principal do cabecalho*/
+
+.parte_principal_cabecalho{
+    height: 55%;
+    display: flex;
+    box-sizing: border-box;
+    padding: 0.7% 4%;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+}
+
+.titulo_nome_marca{
+    font-family: Island Moments;
+    font-size: clamp(1.8rem, 3.6vw, 5rem);
+    font-weight: 200;
+    text-decoration: none;
+    color: black;
+}
+
+.parte_aparecer_menu_entrar_buscar{
+    height: 5vh;
+    max-width: 13.5%;
+    min-width: 110px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.parte_aparecer_menu_entrar_buscar>div{
+    width: 25%;
+    height: auto;
+    text-align: center;
+    position: relative;
+}
+
+.botao_abrir_menu_procura>img{
+    width: 72%;
+}
+
+.botao_abrir_menu_procura>input{
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    cursor: pointer;
+}
+
+.parte_procura_campo_superior{
+    position: fixed;
+    top: -100%;
+    left: 0;
+    width: 100%;
+    background-color: #e9f0ff;
+    height: auto;
+    box-sizing: border-box;
+    padding: 3em 5em 4em 5em;
+    font-size: 16px;
+    z-index: 50;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 1.4vw;
+    transition: 0.7s;
+}
+
+/*Fechar a aba de procura*/
+
+.fechar_lugar_procura{
+    width: 3vw;
+    height: auto;
+    min-width: 20px;
+    min-height: 4px;
+    margin-right: auto;
+    text-align: center;
+    position: relative;
+    margin-bottom: 2em;
+}
+
+.fechar_lugar_procura>svg{
+    width: 100%;
+}
+
+.fechar_lugar_procura>input{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    top: 0;
+    opacity: 0;
+    cursor: pointer;
+}
+
+/*Parte em que tem a barra de pesquisa*/
+
+.parte_lugar_procura{
+    width: 80%;
+    height: 5vw;
+    min-height: 30px;
+    min-width: 200px;
+    display: flex;
+    border-bottom: 2px solid #470921;
+    align-items: center;
+}
+
+.parte_lugar_procura>input{
+    flex: 1;
+    height: auto;
+    border: 0px;
+    height: 100%;
+    background-color: transparent;
+}
+
+.parte_lugar_procura>a{
+    height: 65%;
+    min-width: 30px;
+    width: 5%;;
+    display: block;
+}
+
+.parte_lugar_procura>a>svg{
+    width: 100%;
+    height: 100%;
+}
+
+/*Os produtos mais procurados do menu de pesquisa*/
+
+.parte_lugar_procura>input::placeholder{
+    color: #FFD27C;
+    letter-spacing: 0.4em;
+    font-size: clamp(1.2rem, 2.7vw, 2.6rem);
+    font-family: Afacad;
+}
+
+.botao_abrir_menu_procura>input:checked+.parte_procura_campo_superior{
+    top: 0;
+    transition: 0.7s;
+}
+
+.botao_escolha_acesso_entrar_conta>svg{
+    width: 70%;
+}
+
+.escolher_como_vai_entrar_cabecalho{
+    list-style: none;
+    background-color: cyan;
+    width: 80px;
+    text-align: left;
+    display: none;
+}
+
+.botao_escolha_acesso_entrar_conta:hover>.escolher_como_vai_entrar_cabecalho{
+    display: block;
+    position: absolute;
+}
+
+.escolher_como_vai_entrar_cabecalho>li{
+    height: 4vh;
+    border: 1px solid #d9d9d9;
+    background-color: white;
+}
+
+.escolher_como_vai_entrar_cabecalho>li>a{
+    text-decoration: none;
+    color: #333;
+    font-family: Afacad;
+    font-size: clamp(.8rem, 1.2vw, 2rem);
+}
+
+.botao_abrir_menu_lateral{
+    display: block;
+    border-bottom: 2px solid #232323;
+    border-top: 2px solid #232323;
+    height: 7px;
+    width: 18%;
+    position: relative;
+    z-index: 99;
+}
+
+.botao_abrir_menu{
+    height: 300%;
+    width: 100%;
+    position: absolute;
+    top: -100%;
+    left: 0;
+    opacity: 0;
+    cursor: pointer;
+}
+
+.botao_abrir_menu:checked+.aba_do_menu{
+    right: 0;
+    transition: 0.7s;
+}
+
+/*Aba do menu*/
+
+.aba_do_menu{
+    position: fixed;
+    top: 0;
+    height: 100%;
+    background-color: #f5f5f5;
+    width: 270px;
+    right: -200%;
+    box-sizing: border-box;
+    padding: 26px 23px;
+}
+
+.botao_fechar_menu{
+    text-align: center;
+    height: 30px;
+    width: 30px;
+    position: relative;
+    margin-bottom: 100px;
+}
+
+.botao_fechar_menu>svg{
+    width: 90%;
+}
+
+.icone_fechar_menu{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    top: 0;
+    opacity: 0;
+    transition: 0.7s;
+    cursor: pointer;
+}
+
+.parte_seccoes_pagina{
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    padding: 0 22px;
+}
+
+.parte_seccoes_pagina>a{
+    display: block;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 2px solid #333;
+    color: #333;
+    font-size: clamp(1.3em, 1.6vw, 1.5em);
+    font-family: Afacad;
+    height: 40px;
+    margin-bottom: 10px;
+}
+
+.botao_fechar_menu:hover>svg{
+    fill: #976303;
+}
+
+.parte_seccoes_pagina>a:hover{
+    color: #976303;
+    border-bottom: 2px solid #976303;
+}
+
+/*Apenas elemento decorativo do cabecalho*/
+
+.div_decorativa_cabecalho{
+    background-color: #470921;
+    height: 28%;
+}
+
+/*Conteúdo página principal*/
+
+.Imagem_principal_pagina_inicial{
+    height: 67vh;
+    width: 100%;
+    background-color: red;
+    background-image: url(pagina_inicial/barril_vinho_pagina_inicial.png.webp);
+    background-size: cover;
+    background-position: center;
+    padding: 15% 35% 70px 5%;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+}
+
+#titulo_inicial_pagina_inicial{
+    margin-top: auto;
+    color: #e5e5e5;
+    font-family: Afacad;
+    font-size: clamp(1.4rem, 2vw, 3em);
+}
+
+#subtitulo_inicial_pagina_inicial{
+    color: #e1e1e1;
+    font-size: clamp(1.3rem, 1.8vw, 2.8em);
+    font-family: Afacad;
+}
+
+.conteúdo_principal_pagina_inicial{
+    box-sizing: border-box;
+    width: 100%;
+    padding: 12vh 8% 6vh 8%;
+    height: auto;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.categoria_vinho_pagina_inicial{
+    border-bottom: 3px solid #5E0901;
+    line-height: 150%;
+    font-family: Afacad;
+    font-size: clamp(0.9rem, 1.4vw, 2rem);
+    width: 100%;
+    font-weight: 600;
+    margin-bottom: 3em;
+}
+
+.lugar_grade_produto{
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: auto;
+    column-gap: 1rem;
+    row-gap: 1.5rem;
+    padding-bottom: 40px;
+}
+
+.bloco_produto{
+    background-color: #ffffff;
+    display: flex;
+    box-shadow: 2px -2px 2px rgba(0, 0, 0, 0.5);
+    box-sizing: border-box;
+    padding: 0.7% 2% 15% 2%;
+    text-decoration: none;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    aspect-ratio: 6 / 12;
+}
+
+.bloco_produto>img{
+    width: 53%;
+    min-width: 70px;
+    margin-bottom: 6%;
+}
+
+.bloco_produto>h5{
+    font-family: Afacad;
+    font-size: clamp(0.8em, 1.3vw, 1.9em);
+    color: #222;
+    font-weight: 600;
+    text-align: left;
+    width: 100%;
+    margin-bottom: .7rem;
+}
+
+.lugar_fabricacao_vinho{
+    width: 100%;
+    display: flex;
+    height: auto;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.lugar_fabricacao_vinho>h6{
+    font-family: Afacad;
+    font-size: clamp(.8rem, .9vw, 2vw);
+    font-weight: 400;
+}
+
+.lugar_fabricacao_vinho>li{
+    font-family: Afacad;
+    font-size: clamp(.8rem, .9vw, 2vw);
+    font-weight: 400;
+    list-style-type: lower-roman;
+}
+
+.bloco_produto>h6{
+    font-family: Afacad;
+    font-size: clamp(0.8em, 1.1vw, 1.9em);
+    color: #222;
+    font-weight: 500;
+    text-align: left;
+    width: 100%;
+}
+
+.preco_volume_produto{
+    width: 100%;
+    border-bottom: 2px solid #5E0901;
+    height: 4vh;
+    box-sizing: border-box;
+    padding: 1.7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: auto;
+}
+
+.preco_volume_produto>span{
+    font-family: Afacad;
+    color: #000;
+    font-weight: 600;
+    font-size: clamp(.8em, 1.2vw, 2em);
+}
+
+.lugar_para_ver_melhor_produto{
+    text-decoration: none;
+    font-family: Afacad;
+    background-color: #FFD27C;
+    color: white;
+    display: block;
+    width: 70%;
+    text-align: center;
+    padding: .9em 0;
+    border-radius: 25px;
+    font-weight: 600;
+    letter-spacing: .1em;
+    font-size: clamp(0.8rem, 1.1vw, 2rem);
+    margin-top: .7em;
+}
+
+.anuncio_entre_produtos_pagina_inicial{
+    background-image: url(pagina_inicial/douglas-lopez-Lf5Xzq6NvWw-unsplash.jpg);
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+    aspect-ratio: 4 / 2;
+    margin-bottom: 3rem;
+    margin-top: 60px;
+}
+
+.divisor_pagina_inicial{
+    height: 18vh;
+    font-size: clamp(2.2rem, 6vw, 5rem);
+    font-family: Island Moments;
+    box-sizing: border-box;
+    padding: 1.5% 0;
+    border-bottom: 3px solid #674402;
+    border-top: 3px solid #674402;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.um_pouco_mais_sobre_empresa{
+    width: 100%;
+    padding: 10vh 8vw;
+    box-sizing: border-box;
+    position: relative;
+}
+
+.imagem_motivacionais_vinho{
+    width: 100%;
+    aspect-ratio: 5 / 3;
+    background-color: cyan;
+    background-image: url(quem_somos/KJ_Homepage_Our-Wines-Summer-2025.jfif);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+}
+
+.frase_motivacional_sobre_vinho{
+    height:auto;
+    width: 43%;
+    background-color: #fafafa;
+    position: absolute;
+    top: 12%;
+    left: 0;
+    box-sizing: border-box;
+    border-right: 9px solid #674402;
+    padding: 5% 6% 5% 4%;
+}
+
+.frase_motivacional_sobre_vinho>h5{
+    font-family: Afacad;
+    font-size: clamp(0.8rem, 2.4vw, 3rem);
+    font-weight: 400;
+    letter-spacing: 0.1vw;
+}
+
+.frase_motivacional_sobre_vinho>p{
+    font-family: Afacad;
+    font-size: clamp(.7rem, 1.45vw, 2.4rem);
+    font-weight: 300;
+    margin-top: 1em;
+    letter-spacing: 0.1vw;
+}
+
+.frase_motivacional_sobre_vinho>span{
+    display: block;
+    width: 100%;
+    height: 1.3vh;
+    border-top: 3px solid #5E0901;
+    border-bottom: 3px solid #5E0901;
+    margin-top: 10%;
+}
+
+.um_pouco_mais_sobre_empresa>h4{
+    width: 100%;
+    line-height: 3em;
+    font-size: clamp(1rem, 1.7vw, 2.4rem);
+    font-family: Afacad;
+    letter-spacing: 0.2vw;
+    text-align: center;
+    margin-top: 12vh;
+    margin-bottom: 12vh;
+    font-weight: 400;
+}
+
+.motivos_porque_escolher_nos{
+    height: auto;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: auto;
+    gap: 1.5em;
+}
+
+.unidade_motivo_porque_nos{
+    aspect-ratio: 3 / 5;
+    box-shadow: 3px 3px 4px rgba(0, 0, 0, 0.5);
+    text-align: center;
+}
+
+.topico_motivo_porque_nos{
+    height: 18%;
+    box-sizing: border-box;
+    width: 100%;
+    padding: 6% 9%;
+}
+
+.topico_motivo_porque_nos>h6{
+    font-size: clamp(.7rem, 1.5vw, 2.1rem);
+    font-family: Afacad;
+    font-weight: 400;
+    color: #470921;
+    text-align: left;
+}
+
+.texto_convidativo_porque_nos{
+    font-size: clamp(.6rem, 1.4vw, 2rem);
+    font-family: Afacad;
+    font-weight: 400;
+    text-align: left;
+}
+
+.imagem_representativa_porque_nos{
+    height: 82%;
+    width: 100%;
+}
+
+#img_porque_nos_tradicao{
+    background-image: url(quem_somos/Vinhos-da-Toscana-toda-a-Tradicao-do-Vinho-Italiano.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+#img_representativa_porque_nos{
+    height: 42%;
+    width: 100%;
+    background-image: url(quem_somos/tomando_vinho.jfif);
+    background-position: center;
+    background-size: cover;
+}
+
+#img_porque_nos_artesanal{
+    background-image: url(quem_somos/fabricacao.jfif);
+    background-position: center;
+    background-size: cover;
+}
+
+.texto_meio_convidativo_porque_nos{
+    width: 60%;
+    text-align: center;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0 15%;
+    font-size: clamp(.8rem, 1.6vw, 2.1rem);
+    font-family: Afacad;
+    margin-top: 12%;
+    margin-bottom: 9%;
+}
+
+.parte_curiosa_porque_nos{
+    padding: 2.5% 19%;
+    border: 3px solid #470921;
+    font-size: clamp(0.8rem, 1.4vw, 2rem);
+    font-weight: 500;
+    font-family: Afacad;
+    text-decoration: none;
+    color: #470921;
+    font-weight: 300;
+}
+
+/*Rodapé dos sites*/
+
+.rodape_finais_sites{
+    background-color: #232323;
+    height: auto;
+    width: 100%;
+    padding: 2em 6em;
+    box-sizing: border-box;
+    font-size: 1.2vw;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: auto;
+    grid-template-areas:
+    "redesocial informacao pagamento"
+    "copyright copyright copyright"
+    ;
+    color: #e3e9fd;
+    font-family: Afacad;
+    gap: 40px;
+}
+
+.rodape_finais_sites h5{
+    font-size: clamp(.9rem, 1.5vw, 3rem);
+}
+
+.rodape_finais_sites{
+    font-size: clamp(.8rem, 1.3vw, 2.8rem);
+}
+
+.rodape_finais_sites a{
+    display: inline-block;
+    text-decoration: none;
+    margin-right: 10px;
+    transition: 0.5s;
+    margin-top: 10px;
+}
+
+.rodape_finais_sites a:hover{
+    transform: scaleX(-1);
+    transition: 0.5s;
+}
+
+.rodape_finais_sites svg{
+    fill: #d9d9d9;
+    width: 20px;
+}
+
+.redes_sociais_rodape{
+    grid-area: redesocial;
+}
+
+.informacoes_extras_rodape{
+    grid-area: informacao;
+}
+
+.forma_pagamento_rodape{
+    grid-area: pagamento;
+}
+
+.copyright_rodape{
+    grid-area: copyright;
+    text-align: center;
+    padding-top: 10px;
+    border-top: 2px solid #d9d9d9;
+}
+
+.area_formas_pagamento_rodape{
+    max-width: 230px;
+    margin-top: 10px;
+    flex: 1;
+    flex-wrap: wrap;
+    row-gap: 5px;
+    height: auto;
+    display: flex;
+}
+
+.area_formas_pagamento_rodape>div{
+    width: 40px;
+    height: 30px;
+    margin-right: 5px;
+}
+
+.area_formas_pagamento_rodape>div>img{
+    width: 100%;
+}
+
+/*Página de grade de produto*/
+
+.lugar_escolha_tipo_vinho{
+    height: auto;
+    box-sizing: border-box;
+    width: 100%;
+    font-size: 16px;
+    padding: 2em 4em;
+    position: relative;
+}
+
+.lugar_escolha_tipo_vinho>h2{
+    font-family: Afacad;
+    cursor: pointer;
+    width: 10%;
+
+}
+.lugar_escolha_tipo_vinho>div{
+    width: 100%;
+    position: absolute;
+    left: 0;
+    top: 60%;
+    display: none;
+}
+
+.lugar_escolha_tipo_vinho>h2:hover+div{
+    display: block;
+}
+
+.lugar_escolha_tipo_vinho>div:hover{
+    display: block;
+    left: 0;
+    top: 60%;
+}
+
+.lugar_escolha_tipo_vinho>h2:hover~.lugar_escolha_tipo_vinho>div{
+    opacity: 100%;
+    left: 0;
+    top: 10%;
+}
+
+.escolha_tipo_categoria_produto{
+    height: auto;
+    padding: 3vh 4vw;
+    width: 100%;
+    background-color: #e1e1e1;
+    box-sizing: border-box;
+    top: 65%;
+    left: 0%;
+    font-size: 16px;
+    padding: 3em 10em;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: auto;
+    gap: 20px;
+}
+
+.categorias_disponiveis_para_escolher{
+    width: 100%;
+    height: auto;
+}
+
+.categorias_disponiveis_para_escolher>h3{
+    font-family: Afacad;
+    font-size: clamp(.9rem, 1.4vw, 2rem);
+    margin-bottom: .3rem;
+    color: #333;
+}
+
+.categorias_disponiveis_para_escolher>ul{
+    list-style: none;
+}
+
+.categorias_disponiveis_para_escolher>ul>li{
+    font-family: Afacad;
+    font-size: clamp(1rem, 1.3vw, 1.8rem);
+    font-size: 500;
+    transition: 0.5s;
+}
+
+.categorias_disponiveis_para_escolher>ul>li>a{
+    text-decoration: none;
+    color: #232323;
+}
+
+.categorias_disponiveis_para_escolher>ul>li>a:hover{
+    color: #5E0901;
+    transition: 0.5s;
+}
+
+/*Página de busca*/
+
+.apenas_para_dar_padding_titulo_h4{
+    height: auto;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 1em 5em;
+}
+
+.apenas_para_dar_padding_titulo_h4>h4{
+    font-size: clamp(.9rem, 1.4vw, 2rem);
+    font-family: Afacad;
+    color: #b2b2b2;
+}
+
+/*Quem somos página*/
+
+#quem_somos_page {
+    width: 100%;          
+    padding: 2em 8em;
+    box-sizing: border-box;
+}
+
+#quem_somos_page img {
+    width: 30%;
+    min-width: 150px;     
+    height: auto;
+    float: right;
+    margin-left: 10px;
+    margin-bottom: 10px;
+}
+
+#quem_somos_page p {       
+    font-family: Afacad;
+    font-size: clamp(.9rem, 1.4vw, 3rem);
+    margin-bottom: 10px;
+}
+
+#titulo_quem_somos{
+    font-family: Afacad;
+    font-size: clamp(1.1rem, 1.7vw, 3.4rem);
+    margin-bottom: 20px;
+
+}
+
+/*Página de olhar os produtos no carrinho*/
+
+#conteudo_principal_pagina_carrinho{
+    box-sizing: border-box;
+    padding: 5vh 5%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 2rem;
+}
+
+/* parte dos produtos */
+#parte_dos_itens_que_escolheu{
+    flex: 1 1 60%;
+    min-width: 350px;
+}
+
+.voltar_compra_meu_carrinho{
+    display: flex;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.voltar_compra_meu_carrinho>h2{
+    font-size: 1.5rem;
+    font-family: Afacad, sans-serif;
+}
+
+.voltar_compra_meu_carrinho>a{
+    display: flex;
+    align-items: center;
+    font-size: 1rem;
+    color: #470921;
+    text-decoration: none;
+    font-family: Afacad, sans-serif;
+    margin-left: auto;
+    gap: .3rem;
+}
+
+.voltar_compra_meu_carrinho svg{
+    height: 1rem;
+    fill: #470921;
+}
+
+.itens_escolhidos_cliente{
+    box-sizing: border-box;
+    width: 100%;
+    padding: 1rem;
+    display: flex;
+    border: 2px solid #d9d9d9;
+    gap: 1rem;
+}
+
+.img_item_escolhido_cliente{
+    height: auto;
+    max-height: 160px;
+    width: 20%;
+    min-width: 100px;
+}
+
+.informacoes_local_quant_nome_produto{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.informacoes_local_quant_nome_produto>h3{
+    font-family: Afacad, sans-serif;
+    font-size: 1rem;
+    line-height: 1.2;
+}
+
+.informacoes_local_quant_nome_produto>h4{
+    font-family: Afacad, sans-serif;
+    font-size: .95rem;
+    font-weight: 500;
+}
+
+.informacoes_quant_mais_menos{
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+}
+
+.informacoes_quant_mais_menos>span{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 2vh;
+    width: 1.5vw;
+    min-width: 20px;
+    min-height: 20px;
+    border: 2px solid #5E0901;
+    cursor: pointer;
+}
+
+.informacoes_quant_mais_menos>span>svg{
+    height: 50%;
+    fill: #5E0901;
+}
+
+.informacoes_quant_mais_menos>p{
+    font-size: 1rem;
+    font-family: Afacad, sans-serif;
+}
+
+/* valor e remover */
+.informacoes_valor_unidade{
+    margin-left: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: space-between;
+}
+
+.informacoes_valor_unidade>h3{
+    font-size: 1rem;
+    font-family: Afacad, sans-serif;
+    letter-spacing: .5px;
+}
+
+.informacoes_valor_unidade>a{
+    padding: .3rem 1rem;
+    color: #5E0901;
+    border: 2px solid #5E0901;
+    font-family: Afacad, sans-serif;
+    text-decoration: none;
+    font-size: clamp(.7rem, .9vw, 2rem);
+    font-weight: 500;
+}
+
+/* formulário resumo */
+#lugar_verificar_valor_compra{
+    flex: 1 1 30%;
+    min-width: 280px;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+#lugar_verificar_valor_compra>input,
+#lugar_verificar_valor_compra>div{
+    border: 2px solid #d9d9d9;
+    padding: .6rem;
+    font-family: Afacad, sans-serif;
+    font-size: 1rem;
+    background: #fff;
+}
+
+#lugar_verificar_valor_compra>input::placeholder{
+    color: #000;
+}
+
+#lugar_verificar_valor_compra>div{
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+}
+
+#lugar_verificar_valor_compra>div>input{
+    flex: 1;
+    padding: .4rem;
+    border: 2px solid #d9d9d9;
+}
+
+#lugar_verificar_valor_compra>div>button{
+    background-color: #674402;
+    color: #fff;
+    border: none;
+    padding: .5rem 1rem;
+    cursor: pointer;
+    font-family: Afacad, sans-serif;
+    font-size: .9rem;
+}
+
+#lugar_verificar_valor_compra>input[type="submit"]{
+    background: #fff;
+    border: 2px solid #000;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+/*Página sobre o produto e suas informações*/
+
+.pagina_sobre_produto{
+    width: 100%;
+    padding: 12vh 14vw 0 14vw;
+    display: flex;
+    flex-wrap: wrap;
+    box-sizing: border-box;
+    align-items: flex-start;
+}
+
+.pagina_sobre_produto>img{
+    flex: 1 1 200px;
+    max-width: 55%;
+}
+
+.parte_precos_nome_produto{
+    flex: 1 1 200px;
+    max-width: 37%;
+    background-color: #fff;
+    border: 2px solid rgba(0, 0, 0, 0.06);
+    box-sizing: border-box;
+    padding: 6vh 2vw;
+    display: flex;
+    flex-direction: column;
+    height: auto;
+}
+
+.nome_produto_pagina_produto{
+    font-family: Afacad;
+    font-size: clamp(1.3rem, 1.6vw, 2.4rem);
+}
+
+.parte_informacoes_ano_codigo_ml{
+    width: 100%;
+}
+
+.informacoes_ano_ml{
+    display: flex;
+    justify-content: space-between;
+    margin: 2em 0 1.3em 0;
+}
+
+.informacoes_ano_ml>h3{
+    font-size: clamp(.9rem, 1.3vw, 2.2rem);
+    font-family: Afacad;
+}
+
+.informacoes_ano_ml>h4{
+    font-size: clamp(0.9rem, 1.3vw, 2.2rem);
+    font-family: Afacad;
+}
+
+.preco_produto_pagina_produto{
+    width: 100%;
+    text-align: left;
+    border-bottom: 2px solid #470921;
+    border-top: 2px solid #470921;
+    line-height: 2;
+    font-family: Afacad;
+    font-size: clamp(1.2rem, 1.4vw, 2.3rem);
+    margin: .5em 0 0 0;
+}
+
+.parte_informacoes_ano_codigo_ml>p{
+    font-family: Afacad;
+    font-size: clamp(.8rem, 1.2vw, 2.2rem);
+    font-weight: 600;
+}
+
+.informacoes_compra_carrinho_qnt{
+    height: 16vh;
+    display: grid;
+    grid-template-areas: "quantidade adicionar adicionar"
+    "comprar comprar comprar";
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    column-gap: 1rem;
+    row-gap: .5rem;
+    margin-top: 2em;
+}
+
+.qnt_botao_pagina_produto{
+    grid-area: quantidade;
+    color: rgba(0, 0, 0, 0.7);
+    border: 2px solid #470921;
+    width: 100%;
+    border-radius: 5px;
+}
+
+.adicionar_botao_pagina_produto{
+    grid-area: adicionar;
+    border: 2px solid #470921;
+    font-size: clamp(.9rem, 1.2vw, 2rem);
+    font-family: Afacad;
+    color: #470921;
+    text-decoration: none;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.comprar_botao_pagina_produto{
+    grid-area: comprar;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    text-align: none;
+    background-color: #470921;
+    border-radius: 3px;
+    font-size: clamp(.9rem, 1.2vw, 2rem);
+    text-decoration: none;
+    font-family: Afacad;
+    color: #FFD27C;
+}
+
+.informacoes_relevantes_pagina_produto{
+    background-color: #f2f2f2;
+    box-sizing: border-box;
+    padding: 2em 3em;
+}
+
+.informacoes_relevantes_pagina_produto>h2{
+    color: #232323;
+    font-family: Afacad;
+    font-size: clamp(1.2rem, 1.8vw, 2.6em);
+    margin-bottom: 0.7em;
+}
+
+.informacoes_relevantes_pagina_produto>p{
+    color: #000;
+    font-family: Afacad;
+    font-size: clamp(1rem, 1.4vw, 2rem);
+    margin-bottom: 1em;
+}
+
+.informacoes_adicionais_pagina_produto{
+    width: 100%;
+    padding: 3em 4em;
+    display: flex;
+    gap: 4rem;
+    flex-wrap: wrap;
+    box-sizing: border-box;
+}
+
+.informacoes_adicionais_pagina_produto>h2{
+    width: 100%;
+    font-family: Afacad;
+    font-size: clamp(.9rem, 1.7vw, 2.2rem);
+}
+
+.informacao_adicional{
+    flex: 1 1 17%;
+    height: 30vh;
+    text-align: center;
+}
+
+.informacao_adicional>img{
+    height: 60%;
+    width: auto;
+}
+
+.informacao_adicional>h3{
+    font-family: Afacad;
+    font-size: clamp(1.2rem, 1.5vw, 2.5rem);
+}
+
+.informacao_adicional>h4{
+    font-family: Afacad;
+}
+
+/*Página de fazer cadastro no site*/
+
+.pagina_cadastro_login{
+    background-image: url(pagina_cadastro/2426x1365-Red-Background-Lower-Res-Compressed.png);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.parte_colocar_dados_entrar_site{
+    background-color: white;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    min-height: 100vh;
+    width: 30%;
+    padding: 3em 2em;
+    box-sizing: border-box;
+}
+
+.titulo_parte_colocar_dados{
+    font-family: Afacad;
+    font-size: clamp(1rem, 1.7vw, 2.2rem);
+    margin-bottom: 2em;
+}
+
+.colocar_informacoes_para_entrar{
+    font-family: Afacad;
+    font-size: clamp(.95rem, 1.3vw, 2rem);
+}
+
+.colocar_informacoes_para_entrar>input{
+    height: 6vh;
+    width: 97%;
+    margin-bottom: 1em;
+    border: 2px solid #d9d9d9;
+    border-radius: 5px;
+    box-sizing: border-box;
+    padding-left: 1em;
+}
+
+.aceitar_termos_entrar_conta{
+    font-family: Afacad;
+    font-size: clamp(1rem, 1vw, 1.5rem);
+    display: inline;
+}
+
+.enviar_pedido_entrar_conta{
+    width: 100%;
+    height: 5.5vh;
+    background-color: #5E0901;
+    border: 2px solid #5E0901;
+    color: #FFD27C;
+    font-family: Afacad;
+    font-size: clamp(1rem, 1.2vw, 2rem);
+    margin: 2em 0;
+    cursor: pointer;
+}
+
+.possibilidade_entrar_conta{
+    font-size: clamp(1rem, 1.2vw, 1.7rem);
+    font-family: Afacad;
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+
+.possibilidade_entrar_conta::before{
+    content: "";
+    flex: 1;
+    background-color: #333;
+    height: 2px;
+    margin-right: .5vw;
+}
+
+.possibilidade_entrar_conta::after{
+    content: "";
+    flex: 1;
+    background-color: #333;
+    height: 2px;
+    margin-left: .5vw;
+}
+
+.entrar_com_outra_conta{
+    border: 2px solid #0d0e75;
+    color: #0d0e75;
+    font-size: clamp(.9rem, 1.3vw, 2rem);
+    font-family: Afacad;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 7vh;
+    margin-top: 1em;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.entrar_com_outra_conta>svg{
+    fill: #0d0e75;
+    width: 10%;
+    min-width: 20px;
+    margin-right: .3em;
+}
+
+/*Contatar o setor de atendimento página*/
+
+#pagina_central_atendimento{
+    width: 100%;
+    height: auto;
+    padding: 4em 4em;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+}
+
+#frase_descritiva_atendimento{
+    background-color: #FFD27C;
+    height: auto;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 1em 2em;
+}
+
+#frase_descritiva_atendimento>h2{
+    font-family: Afacad;
+    font-size: clamp(1.1rem, 1.7vw, 3rem);
+}
+
+#frase_descritiva_atendimento>p{
+    font-family: Afacad;
+    font-size: clamp(1rem, 1.2vw, 3rem);
+    margin-top: .5em;
+}
+
+#central_atendimento{
+    max-width: 50%;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.input_informacoes_rapida_atendimento{
+    width: 100%;
+    box-sizing: border-box;
+    border: 2px solid #d9d9d9;
+    height: 7vh;
+    margin-bottom: .5rem;
+    margin-top: 0.3rem;
+}
+
+.identificador_categoria_atendimento{
+    font-family: Afacad;
+    font-size: clamp(1rem, 1.3vw, 2rem);
+}
+
+#descricao_problema_central_atendimento{
+    width: 100%;
+    height: 30vh;
+    box-sizing: border-box;
+    border: 2px solid #d9d9d9;
+    margin-top: .3em;
+    margin-bottom: .5em;
+}
+
+#colocar_arquivo_central_atendimento{
+    width: 100%;
+    border: 2px solid #d9d9d9;
+    height: 7vh;
+    margin-top: .3em;
+}
+
+#enviar_pedido_solicitacao_atendimento{
+    width: 50%;
+    height: 6vh;
+    background-color: #470921;
+    border: 0px;
+    color: white;
+    font-family: Afacad;
+    font-size: clamp(1rem, 1.2vw, 3rem);
+    margin-top: 2em;
+}
+
+#apenas_imagem_ilustratória_atendimento{
+    height: auto;
+    width: 40%;
+    background-image: url(atendimento/banner___34121eb4d4eefb30fb19891d3c8d483b.webp);
+    background-position: center;
+    background-size: cover;
+}
+
+@media (max-width: 1100px) {
+    .lugar_grade_produto{
+        column-gap: 1.4em;
+    }
+    .escolha_tipo_categoria_produto{
+        padding: 3em 7em;
+    }
+}
+
+@media (max-width: 1000px) {
+    .div_cabecalho_central_atendimento{
+        height: 4vh;
+    }
+    .div_cabecalho_central_atendimento>a{
+        font-size: clamp(.9rem, 1.2vw, 2rem);
+    }
+    .cabecalho_topo_site{
+        height: auto;
+    }
+    .parte_principal_cabecalho{
+        height: 7vw;
+    }
+    .div_decorativa_cabecalho{
+        height: 5vh;
+    }
+    .escolha_tipo_categoria_produto{
+        padding: 3em 5em;
+    }
+    .informacao_adicional{
+        flex: 1 1 35%;
+    }
+    .parte_colocar_dados_entrar_site{
+        width: 350px;
+    }
+}
+
+@media (max-width: 900px) {
+    .lugar_grade_produto{
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-rows: auto;
+        column-gap: 1em;
+        row-gap: 1em;
+    }
+
+    .bloco_produto{
+        aspect-ratio: 16 / 25;
+    }
+
+    .bloco_produto>h6{
+        font-size: clamp(.9em, 1.3vw, 1.9em);
+    }
+
+    .preco_volume_produto>span{
+        font-family: Afacad;
+        color: #000;
+        font-weight: 600;
+        font-size: clamp(1em, .8vw, 2em);
+    }
+    .preco_volume_produto{
+        height: auto;
+    }
+    .escolha_tipo_categoria_produto{
+        padding: 3em 2em;
+    }
+}
+
+@media (max-width: 800px) {
+    .div_cabecalho_central_atendimento{
+        height: 4vh;
+    }
+    .parte_principal_cabecalho{
+        height: auto;
+    }
+    .div_decorativa_cabecalho{
+        height: 4vh;
+    }
+    .motivos_porque_escolher_nos{
+        grid-template-columns: 1fr 1fr;
+    }
+    .topico_motivo_porque_nos>h6{
+        font-size: clamp(.7rem, 1.7vw, 2.1rem);
+    }
+    .texto_convidativo_porque_nos{
+        font-size: clamp(.7rem, 1.6vw, 2rem);
+    }
+    .parte_colocar_dados_entrar_site{
+        left: 0%;
+        transform: translateX(0);
+    }
+    #central_atendimento{
+        max-width: 50%;
+    }
+}
+
+@media (max-width: 750px) {
+    #quem_somos_page {      
+    padding: 2em 5em;}
+    .pagina_sobre_produto>img{
+        max-width: 40%;
+    }
+    .parte_precos_nome_produto{
+        max-width: 55%;
+    }
+    .pagina_sobre_produto{
+        padding-bottom: 6vh;
+    }
+    .informacoes_compra_carrinho_qnt{
+        height: 24vh;
+        grid-template-areas: "quantidade"
+        "adicionar"
+        "comprar";
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+    }
+}
+
+@media (max-width: 700px) {
+    #central_atendimento{
+        max-width: 60%;
+    }
+    #apenas_imagem_ilustratória_atendimento{
+        width: 30%;
+    }
+}
+
+@media (max-width: 650px) {
+    .lugar_grade_produto{
+        grid-template-columns: 1fr 1fr;
+        column-gap: 1em;
+    }
+    .frase_motivacional_sobre_vinho{
+        position: static;
+        border: 0px;
+        width: 100%;
+        padding-bottom: 0.05rem;
+    }
+    .frase_motivacional_sobre_vinho>span{
+        border: 0;
+        height: 0;
+    }
+    .topico_motivo_porque_nos>h6{
+        font-size: clamp(.7rem, 2vw, 2.1rem);
+    }
+    .texto_convidativo_porque_nos{
+        font-size: clamp(.5rem, 1.8vw, 2rem);
+    }
+    .escolha_tipo_categoria_produto{
+        grid-template-columns: 1fr 1fr;
+        padding: 3em 4em;
+    }
+    #central_atendimento{
+        max-width: 80%;
+        padding: 1em 2em;
+    }
+    #apenas_imagem_ilustratória_atendimento{
+        display: none;
+    }
+    #pagina_central_atendimento{
+        background-image: url(pagina_cadastro/2426x1365-Red-Background-Lower-Res-Compressed.png);
+    }
+}
+
+@media (max-width: 600px) {
+  #quem_somos_page {     
+    padding: 2em 4em;}
+}
+
+@media (max-width: 500px) {
+    .rodape_finais_sites{
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas: 
+        "redesocial informacao"
+        "pagamento pagamento"
+        "copyright copyright";
+        padding: 2em 4em;
+    }
+    #quem_somos_page>img{
+        width: 80%;
+        float: none;
+    }
+    #quem_somos_page {     
+    padding: 2em 3em;}
+    .pagina_sobre_produto{
+        padding: 12vh 5vw;
+    }
+    .pagina_sobre_produto>img{
+        max-width: 100%;
+    }
+    .parte_precos_nome_produto{
+        max-width: 100%;
+        padding: 4vw 5vw;
+    }
+    .informacao_adicional{
+        flex: 1 1 100%;
+    }
+    .informacoes_compra_carrinho_qnt{
+        height: 18vh;
+        grid-template-areas: "quantidade adicionar adicionar"
+        "comprar comprar comprar";
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: auto;
+    }
+    .parte_colocar_dados_entrar_site{
+        width: 300px;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+    #central_atendimento{
+        max-width: 100%;
+    }
+
+}
+
+
+@media (max-width: 450px) {
+    .escolha_tipo_categoria_produto{
+        padding: 3em 2em;
+        column-gap: 30px;
+    }
+    .lugar_ecolha_tipo_vinho{
+        padding: 2em 2em;
+    }
+    #pagina_central_atendimento{
+        padding: 4em 2em;
+    }
+}
+
+@media (max-width: 400px) {
+    .motivos_porque_escolher_nos{
+        grid-template-columns: 1fr;
+    }
+    .topico_motivo_porque_nos>h6{
+        font-size: clamp(1rem, 4vw, 2.1rem);
+    }
+    .texto_convidativo_porque_nos{
+        font-size: clamp(.9rem, 3vw, 2rem);
+    }
+    #conteudo_principal_pagina_carrinho {
+        flex-direction: column;
+        padding: 2vh 2%;
+        gap: 1rem;
+    }
+
+    #parte_dos_itens_que_escolheu,
+    #lugar_verificar_valor_compra {
+        min-width: 100%;
+        max-width: 100%;
+    }
+
+    .itens_escolhidos_cliente {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .img_item_escolhido_cliente {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .informacoes_local_quant_nome_produto {
+        width: 100%;
+    }
+
+    .informacoes_quant_mais_menos>span {
+        height: 24px;
+        width: 24px;
+    }
+
+    .informacoes_quant_mais_menos>p {
+        font-size: .85rem;
+    }
+
+    .informacoes_valor_unidade {
+        width: 100%;
+        align-items: flex-start;
+    }
+
+    .informacoes_valor_unidade>a {
+        padding: .2rem .5rem;
+        font-size: .8rem;
+    }
+
+    #lugar_verificar_valor_compra {
+        gap: .5rem;
+    }
+
+    #lugar_verificar_valor_compra>input,
+    #lugar_verificar_valor_compra>div {
+        font-size: .85rem;
+        padding: .4rem;
+    }
+
+    #lugar_verificar_valor_compra>div>button {
+        padding: .3rem .5rem;
+        font-size: .8rem;
+    }
+}
+
+@media (max-width: 350px) {
+    .lugar_grade_produto{
+        grid-template-columns: 1fr;
+    }
+    .anuncio_entre_produtos_pagina_inicial{
+        width: 100%;;
+        aspect-ratio: 4 / 8;
+        background-image: url(pagina_inicial/roberta-sorge-IywM7AQTZcM-unsplash.jpg);
+    }
+    .motivos_porque_escolher_nos{
+        grid-template-columns: 1fr;
+    }
+    .topico_motivo_porque_nos>h6{
+        font-size: clamp(0.7rem, 3.5vw, 2.1rem);
+    }
+    .texto_convidativo_porque_nos{
+        font-size: clamp(.6rem, 3.2vw, 2rem);
+    }
+    .escolha_tipo_categoria_produto{
+        padding: 3em 4em;
+        grid-template-columns: 1fr;
+        overflow-y: auto;
+        height: 90vh;
+    }
+}
+
+@media (max-width: 340px) {
+    .rodape_finais_sites{
+        grid-template-columns: 1fr;
+        grid-template-areas: 
+        "redesocial"
+        "informacao"
+        "pagamento"
+        "copyright";
+        padding: 2em 3em;
+    }
+    .parte_colocar_dados_entrar_site{
+        width: 100%;
+        left: 0%;
+        transform: translateX(0%);
+    }
+    .colocar_informacoes_para_entrar{
+        height: 5vh;
+    }
+    #enviar_pedido_solicitacao_atendimento{
+        width: 100%;
+    }
+    #pagina_central_atendimento{
+        padding: 4em 0;
+    }
+}
+
+@media (max-width: 325px) {
+    .Imagem_principal_pagina_inicial{
+        height: 45vh;
+        padding-bottom: 50px;
+    }
+    .lugar_grade_produto{
+        padding-bottom: 90px;
+    }
+    #titulo_inicial_pagina_inicial{
+        font-size: clamp(.9rem, 1.3vw, 2rem);
+    }
+    #subtitulo_inicial_pagina_inicial{
+        font-size: clamp(.8rem, 1.2vw, 1.9rem);
+    }
+    .escolha_tipo_categoria_produto{
+        padding: 3em 3em;
+    }
+    .lugar_ecolha_tipo_vinho{
+        padding: 2em 1em;
+    }
+}
+
+@media (max-width: 300px) {
+    .informacoes_compra_carrinho_qnt{
+        height: 24vh;
+        grid-template-areas: "quantidade"
+        "adicionar"
+        "comprar";
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+    }
+}
+
+@media (max-width: 280px) {
+    #pagina_central_atendimento{
+        padding: 4em 0;
+    }
+}
+
+
+
